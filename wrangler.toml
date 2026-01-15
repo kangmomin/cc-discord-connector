@@ -1,0 +1,6 @@
+name = "claude-bridge"
+main = "main.py"  # 실제 파이썬 코드 파일 경로
+compatibility_date = "2026-01-15"
+
+[python_worker]
+enabled = true # Python 환경 활성화

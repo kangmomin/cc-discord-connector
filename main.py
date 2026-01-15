@@ -24,7 +24,7 @@ async def on_fetch(request):
     if "/notify" in url and method == "POST":
         data = await request.json()
         # Discord Webhook 주소를 여기에 넣으세요
-        webhook_url = "YOUR_DISCORD_WEBHOOK_URL"
+        webhook_url = "https://discord.com/api/webhooks/1460911917756453029/Go8qEzMnjTHUhTLQ62GADlwi9sW9puJdl_4MEE4GLc7tjkihsuVdQFcIw8c-DRh2hACz"
         await fetch(webhook_url, method="POST", 
             headers={"Content-Type": "application/json"},
             body=json.dumps(data))
